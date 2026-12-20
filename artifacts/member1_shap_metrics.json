@@ -1,0 +1,92 @@
+{
+  "model_version": "RF-Physics-Platt-v1.0",
+  "n_test": 2000,
+  "n_test_failures": 68,
+  "pr_auc": 0.90376,
+  "roc_auc": 0.98556,
+  "threshold_t_star": 0.23,
+  "confusion_matrix": {
+    "TP": 57,
+    "FP": 8,
+    "FN": 11,
+    "TN": 1924
+  },
+  "total_cost_usd": 59000.0,
+  "shap_base_value": 0.033756,
+  "shap_max_additivity_error": 5.218048215738236e-15,
+  "shap_compute_seconds": 10.05,
+  "tp_case": {
+    "test_idx": 64,
+    "raw_inputs": {
+      "Type": "L",
+      "Air temperature [K]": 299.1,
+      "Process temperature [K]": 310.2,
+      "Rotational speed [rpm]": 1317,
+      "Torque [Nm]": 54.8,
+      "Tool wear [min]": 231
+    },
+    "physics_features": {
+      "Thermal_Diff_K": 11.1,
+      "Mechanical_Power_W": 7557.79,
+      "Overstrain_Index": 12658.8
+    },
+    "flags": {
+      "TWF": 0,
+      "HDF": 0,
+      "PWF": 0,
+      "OSF": 1,
+      "RNF": 0
+    },
+    "raw_prob": 1.0,
+    "cal_prob": 1.0,
+    "shap_values": {
+      "Air temperature [K]": -0.00169,
+      "Process temperature [K]": 0.00065,
+      "Rotational speed [rpm]": 0.03347,
+      "Torque [Nm]": 0.00546,
+      "Tool wear [min]": 0.08097,
+      "Thermal_Diff_K": -0.01125,
+      "Mechanical_Power_W": -0.00718,
+      "Overstrain_Index": 0.80653,
+      "Type_L": 0.04425,
+      "Type_M": 0.01504
+    }
+  },
+  "fn_twf_case": {
+    "test_idx": 121,
+    "raw_inputs": {
+      "Type": "L",
+      "Air temperature [K]": 297.8,
+      "Process temperature [K]": 308.9,
+      "Rotational speed [rpm]": 1871,
+      "Torque [Nm]": 25.6,
+      "Tool wear [min]": 200
+    },
+    "physics_features": {
+      "Thermal_Diff_K": 11.1,
+      "Mechanical_Power_W": 5015.82,
+      "Overstrain_Index": 5120.0
+    },
+    "flags": {
+      "TWF": 1,
+      "HDF": 0,
+      "PWF": 0,
+      "OSF": 0,
+      "RNF": 0
+    },
+    "raw_prob": 0.0012,
+    "cal_prob": 0.001,
+    "shap_values": {
+      "Air temperature [K]": -0.00134,
+      "Process temperature [K]": -0.00022,
+      "Rotational speed [rpm]": -0.00369,
+      "Torque [Nm]": -0.00303,
+      "Tool wear [min]": -0.00353,
+      "Thermal_Diff_K": -0.00446,
+      "Mechanical_Power_W": -0.00433,
+      "Overstrain_Index": -0.01295,
+      "Type_L": 0.0007,
+      "Type_M": 0.00025
+    }
+  }
+}
