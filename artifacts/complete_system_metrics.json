@@ -1,0 +1,84 @@
+{
+  "stage1_binary": {
+    "model": "RF-Physics-Platt-v1.0",
+    "t_star": 0.23,
+    "pr_auc": 0.90376,
+    "roc_auc": 0.98556,
+    "TP": 57,
+    "FP": 8,
+    "FN": 11,
+    "TN": 1924,
+    "maintenance_cost_usd": 59000.0,
+    "baseline_no_model_cost_usd": 340000.0,
+    "net_savings_usd": 281000.0
+  },
+  "hybrid_preventive_guardrail": {
+    "rule": "Stage1_Alarm (p >= 0.23) OR Preventive_Tool_Check (Tool_wear >= 200 min)",
+    "TP": 65,
+    "FP": 151,
+    "FN": 3,
+    "TN": 1781,
+    "overall_failure_recall": 0.9559,
+    "twf_caught_total": 9
+  },
+  "stage2_fault_diagnosis": [
+    {
+      "Failure_Mode": "HDF",
+      "Physical_Nature": "Deterministic",
+      "Train_Support": 86,
+      "Test_Support": 29,
+      "OOF_Threshold": 0.43,
+      "CV_PR_AUC": 0.994,
+      "Test_PR_AUC": 0.9788,
+      "Test_ROC_AUC": 0.9997,
+      "Test_Precision": 0.931,
+      "Test_Recall": 0.931,
+      "Test_F1": 0.931
+    },
+    {
+      "Failure_Mode": "PWF",
+      "Physical_Nature": "Deterministic",
+      "Train_Support": 82,
+      "Test_Support": 13,
+      "OOF_Threshold": 0.33,
+      "CV_PR_AUC": 1.0,
+      "Test_PR_AUC": 1.0,
+      "Test_ROC_AUC": 1.0,
+      "Test_Precision": 1.0,
+      "Test_Recall": 1.0,
+      "Test_F1": 1.0
+    },
+    {
+      "Failure_Mode": "OSF",
+      "Physical_Nature": "Deterministic",
+      "Train_Support": 82,
+      "Test_Support": 16,
+      "OOF_Threshold": 0.26,
+      "CV_PR_AUC": 0.9972,
+      "Test_PR_AUC": 1.0,
+      "Test_ROC_AUC": 1.0,
+      "Test_Precision": 1.0,
+      "Test_Recall": 1.0,
+      "Test_F1": 1.0
+    },
+    {
+      "Failure_Mode": "TWF",
+      "Physical_Nature": "Stochastic Boundary",
+      "Train_Support": 36,
+      "Test_Support": 10,
+      "OOF_Threshold": 0.15,
+      "CV_PR_AUC": 0.0584,
+      "Test_PR_AUC": 0.0954,
+      "Test_ROC_AUC": 0.8653,
+      "Test_Precision": 0.0566,
+      "Test_Recall": 0.6,
+      "Test_F1": 0.1034
+    }
+  ],
+  "two_stage_cascade_routing": {
+    "stage1_true_positives": 57,
+    "evaluated_with_known_mode": 57,
+    "primary_root_cause_accuracy_pct": 98.25,
+    "exact_multilabel_match_pct": 91.23
+  }
+}
