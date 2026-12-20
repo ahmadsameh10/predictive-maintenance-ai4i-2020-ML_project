@@ -6,14 +6,14 @@ Department of Artificial Intelligence Engineering, Faculty of Engineering, Manso
 
 ## Team
 
-| # | Member | ID | Contribution |
-|---|--------|----|--------------|
-| 1 | Ahmad Sameh Talaat Abdelhadi | 24040320 | Exact TreeSHAP, collinearity-aware grouped attribution, Stage-2 cascade integration, audit logging |
-| 2 | Ali Hisham Amera | 24040377 | Data-quality audit, outlier retention, target-leakage prevention, stratified 80:20 split |
-| 3 | Abdelrahman Magdi Abdel Nabi | 24040843 | Exploratory data analysis (KDE, boxplots, quality grades, correlations) |
-| 4 | Ahmed Osama Mahmoud El-Sherbiny | 24040529 | Physics-informed features (`Thermal_Diff_K`, `Mechanical_Power_W`, `Overstrain_Index`), VIF diagnostics |
-| 5 | Islam Mahmoud Abdelrafe | 24040895 | Classical and ensemble benchmarking (5 models x 3 imbalance strategies) |
-| 6 | Adel Mahmoud Mohamed Soliman | 24040021 | MLP, Platt probability calibration, cost-optimal alarm threshold `t*` |
+| # | Member | Contribution |
+|---|--------|--------------|
+| 1 | Ahmad Sameh Talaat Abdelhadi | Exact TreeSHAP, collinearity-aware grouped attribution, Stage-2 cascade integration, audit logging |
+| 2 | Ali Hisham Amera | Data-quality audit, outlier retention, target-leakage prevention, stratified 80:20 split |
+| 3 | Abdelrahman Magdi Abdel Nabi | Exploratory data analysis (KDE, boxplots, quality grades, correlations) |
+| 4 | Ahmed Osama Mahmoud El-Sherbiny | Physics-informed features (`Thermal_Diff_K`, `Mechanical_Power_W`, `Overstrain_Index`), VIF diagnostics |
+| 5 | Islam Mahmoud Abdelrafe | Classical and ensemble benchmarking (5 models x 3 imbalance strategies) |
+| 6 | Adel Mahmoud Mohamed Soliman | MLP, Platt probability calibration, cost-optimal alarm threshold `t*` |
 
 ## Method
 
