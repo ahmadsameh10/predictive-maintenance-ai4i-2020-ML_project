@@ -1,0 +1,72 @@
+{
+  "MLP": {
+    "calibrator": "platt",
+    "calibrator_cv_brier": {
+      "none": 0.01251,
+      "platt": 0.01278,
+      "isotonic": 0.0125
+    },
+    "t_star": 0.135,
+    "pr_auc": 0.8251038905331186,
+    "pr_auc_ci95": [
+      0.7392952979730856,
+      0.8998200167100637
+    ],
+    "roc_auc": 0.9833531238582389,
+    "brier_raw": 0.012196587340589204,
+    "brier_cal": 0.01223641959771169,
+    "ece_raw": 0.009557193392261689,
+    "ece_cal": 0.006981627951537719,
+    "cost_at_0_50": 104000.0,
+    "cost_at_t_star": 83500.0,
+    "saving": 20500.0,
+    "saving_pct": 19.71153846153846,
+    "saving_ci95": [
+      -8000.0,
+      52512.499999999985
+    ],
+    "saving_per_10000_machines": 102500.0
+  },
+  "Random Forest (Member 5)": {
+    "calibrator": "platt",
+    "calibrator_cv_brier": {
+      "none": 0.00622,
+      "platt": 0.00623,
+      "isotonic": 0.00624
+    },
+    "t_star": 0.23,
+    "pr_auc": 0.9037610144149125,
+    "pr_auc_ci95": [
+      0.8345213394164412,
+      0.9553836916715288
+    ],
+    "roc_auc": 0.9855605285592498,
+    "brier_raw": 0.006929111380015213,
+    "brier_cal": 0.006897820731325641,
+    "ece_raw": 0.0038647206685021532,
+    "ece_cal": 0.003941177237952335,
+    "cost_at_0_50": 61000.0,
+    "cost_at_t_star": 59000.0,
+    "saving": 2000.0,
+    "saving_pct": 3.278688524590164,
+    "saving_ci95": [
+      -5000.0,
+      13500.0
+    ],
+    "saving_per_10000_machines": 10000.0
+  },
+  "_setup": {
+    "n_test": 2000,
+    "n_test_failures": 68,
+    "cost_fn": 5000.0,
+    "cost_fp": 500.0,
+    "theoretical_t": 0.09090909090909091,
+    "cost_if_no_model": 340000.0,
+    "mlp_feature_set": "VIF-pruned (Member 4)",
+    "mlp_oof_pr_auc": {
+      "full (Member 5 inputs)": 0.7970706775731528,
+      "VIF-pruned (Member 4)": 0.8059929198748362
+    },
+    "n_mlp_seeds": 5
+  }
+}
